@@ -1,5 +1,8 @@
 # Data Pipeline with Reddit, Airflow, Celery, Postgres, S3, AWS Glue, Athena, and Redshift
 
+> **Credit:** built by following Yusuf Ganiyu's [RedditDataEngineering](https://github.com/airscholar/RedditDataEngineering) project, as hands-on practice with Airflow, Celery and the AWS analytics stack (S3, Glue, Athena, Redshift).
+
+
 This project provides a comprehensive data pipeline solution to extract, transform, and load (ETL) Reddit data into a Redshift data warehouse. The pipeline leverages a combination of tools and services including Apache Airflow, Celery, PostgreSQL, Amazon S3, AWS Glue, Amazon Athena, and Amazon Redshift.
 
 ## Table of Contents
@@ -37,7 +40,7 @@ The pipeline is designed to:
 ## System Setup
 1. Clone the repository.
    ```bash
-    git clone https://github.com/airscholar/RedditDataEngineering.git
+    git clone https://github.com/Abhay-sisodia/Reddit-Data-Engineering.git
    ```
 2. Create a virtual environment.
    ```bash
